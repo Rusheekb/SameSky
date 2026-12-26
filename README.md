@@ -3,8 +3,9 @@
 **Game night for the two of you, miles apart.** Real-time mini-games made for long-distance
 couples: open the site on both phones (or laptops), hop on a call, and play together live.
 
-**Play:** <https://rusheekb.github.io/SameSky/> once GitHub Pages is switched on (see
-[SETUP.md](SETUP.md), it takes two minutes).
+**Play:** <https://rusheekb.github.io/SameSky/>
+
+To host your own copy, see [SETUP.md](SETUP.md).
 
 ## The games
 
