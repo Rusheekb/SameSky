@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, claude/couple-game-realtime-9clmnt]
+    branches: [main]
   workflow_dispatch:
 
 # Least privilege: only the deploy job can publish to Pages.
